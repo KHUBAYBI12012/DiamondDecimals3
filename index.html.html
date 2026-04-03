@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diamond Decimals - Grade 8</title>
+<style>
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #0f1d40;
+    color: white;
+    overflow: hidden;
+}
+
+.math-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 600px;
+    color: #ffffff08;
+    user-select: none;
+    pointer-events: none;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    width: 200%;
+    height: 200%;
+    z-index: 0;
+}
+
+.container {
+    height: 100%;
+    display: flex;
+    justify-content: center; /* horizontal center */
+    align-items: center;     /* vertical center */
+    position: relative;
+    z-index: 1;
+    text-align: center;      /* center all text horizontally */
+}
+
+.slide {
+    position: absolute;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;     /* center content */
+    width: 80%;
+    height: 100%;
+    box-sizing: border-box;
+}
+.slide.active { opacity: 1; z-index: 2; }
+
+h1 { font-size: 60px; margin-bottom: 10px; }
+h2 { font-size: 42px; margin-bottom: 15px; }
+p { font-size: 22px; max-width: 900px; line-height: 1.5; margin: 10px 0; }
+
+.diamond {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    margin: 30px auto;
+}
+.diamond div {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    border: 3px solid white;
+    transform: rotate(45deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+}
+.diamond div span { transform: rotate(-45deg); }
+
+.top { top: 0; left: 85px; }
+.bottom { bottom: 0; left: 85px; }
+.left { top: 85px; left: 0; }
+.right { top: 85px; right: 0; }
+
+.nav-button {
+    position: fixed;
+    bottom: 30px;
+    padding: 15px 25px;
+    font-size: 24px;
+    background-color: #ffffff05; /* extremely dim initially */
+    border: none;
+    color: #ffffff05;            
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s;
+    z-index: 10;
+}
+.nav-button.enabled {
+    color: #ffffff55;  
+    background-color: #ffffff15;
+    cursor: pointer;
+}
+.nav-button:disabled { 
+    background-color: #ffffff01; 
+    color:#ffffff01; 
+    cursor: default; 
+}
+#prevBtn { left: 30px; }
+#nextBtn { right: 30px; }
+</style>
+</head>
+<body>
+
+<div class="math-bg">+ × ÷ = − √ ∑ ∞ π</div>
+<div class="container">
+
+<!-- Slide 1 -->
+<div class="slide active">
+    <h1>💎 Diamond Decimals 💎</h1>
+    <h2>Grade 8 Mathematics</h2>
+    <p>Discover how diamond-shaped diagrams help visualize relationships between decimal numbers. Practice addition, multiplication, and logical thinking to prepare for algebra. 📚✨</p>
+</div>
+
+<!-- Slide 2 -->
+<div class="slide">
+    <h2>What Are Diamond Decimals?</h2>
+    <p>Diamond decimals are puzzles that use a diamond-shaped diagram to show relationships between numbers. The left and right positions hold the main numbers, the top shows their product (×), and the bottom shows their sum (+). Using decimals improves accuracy and prepares students for algebraic thinking. 🧮🔢</p>
+</div>
+
+<!-- Problem 1 -->
+<div class="slide">
+    <h2>Problem 1 🟦</h2>
+    <p>Description: Fill in the missing numbers in the diamond below. Use the sum (+) at the bottom and find the missing top (product) and right numbers. 💡</p>
+    <div class="diamond">
+        <div class="top"><span>?</span></div>
+        <div class="bottom"><span>9.0</span></div>
+        <div class="left"><span>4.5</span></div>
+        <div class="right"><span>?</span></div>
+    </div>
+</div>
+
+<!-- Solution 1 -->
+<div class="slide">
+    <h2>Solution 1 ✅</h2>
+    <p>Step 1: Known left = 4.5, Bottom (sum) = 9.0</p>
+    <p>Step 2: Right = Bottom − Left = 9.0 − 4.5 = 4.5</p>
+    <p>Step 3: Top (Product) = Left × Right = 4.5 × 4.5 = 20.25</p>
+    <p>Step 4: Completed diamond: Top = 20.25, Bottom = 9.0, Left = 4.5, Right = 4.5</p>
+</div>
+
+<!-- Problem 2 -->
+<div class="slide">
+    <h2>Problem 2 🟦</h2>
+    <p>Description: Find the missing number when you know the top (product) and left number. Then calculate the bottom (sum). 🔢</p>
+    <div class="diamond">
+        <div class="top"><span>12.0</span></div>
+        <div class="bottom"><span>?</span></div>
+        <div class="left"><span>3.0</span></div>
+        <div class="right"><span>?</span></div>
+    </div>
+</div>
+
+<!-- Solution 2 -->
+<div class="slide">
+    <h2>Solution 2 ✅</h2>
+    <p>Step 1: Known top = 12.0, Left = 3.0</p>
+    <p>Step 2: Right = Top ÷ Left = 12.0 ÷ 3.0 = 4.0</p>
+    <p>Step 3: Bottom (Sum) = Left + Right = 3.0 + 4.0 = 7.0</p>
+    <p>Step 4: Completed diamond: Top = 12.0, Bottom = 7.0, Left = 3.0, Right = 4.0</p>
+</div>
+
+<!-- Problem 3 -->
+<div class="slide">
+    <h2>Problem 3 🟦</h2>
+    <p>Description: Determine the missing left and right numbers when the sum and product are given. 🧮</p>
+    <div class="diamond">
+        <div class="top"><span>18.0</span></div>
+        <div class="bottom"><span>9.0</span></div>
+        <div class="left"><span>?</span></div>
+        <div class="right"><span>?</span></div>
+    </div>
+</div>
+
+<!-- Solution 3 -->
+<div class="slide">
+    <h2>Solution 3 ✅</h2>
+    <p>Step 1: Bottom (Sum) = 9.0, Top (Product) = 18.0</p>
+    <p>Step 2: Let Left = x, Right = y</p>
+    <p>Step 3: x + y = 9.0 → y = 9.0 − x</p>
+    <p>Step 4: x × y = 18.0 → x × (9.0 − x) = 18.0 → 9x − x² = 18 → x² − 9x + 18 = 0</p>
+    <p>Step 5: Solve quadratic: x = 3 or x = 6 → Right = 6 or 3</p>
+    <p>Step 6: Completed diamond: Top = 18, Bottom = 9, Left = 3, Right = 6 (or Left = 6, Right = 3)</p>
+</div>
+
+<!-- Problem 4 -->
+<div class="slide">
+    <h2>Problem 4 🟦</h2>
+    <p>Description: Fill in missing numbers using decimals. The sum and left number are given. ✨</p>
+    <div class="diamond">
+        <div class="top"><span>?</span></div>
+        <div class="bottom"><span>5.5</span></div>
+        <div class="left"><span>2.5</span></div>
+        <div class="right"><span>?</span></div>
+    </div>
+</div>
+
+<!-- Solution 4 -->
+<div class="slide">
+    <h2>Solution 4 ✅</h2>
+    <p>Step 1: Bottom (Sum) = 5.5, Left = 2.5</p>
+    <p>Step 2: Right = Bottom − Left = 5.5 − 2.5 = 3.0</p>
+    <p>Step 3: Top (Product) = Left × Right = 2.5 × 3.0 = 7.5</p>
+    <p>Step 4: Completed diamond: Top = 7.5, Bottom = 5.5, Left = 2.5, Right = 3.0</p>
+</div>
+
+<!-- Tip -->
+<div class="slide">
+    <h2>💡 Tip</h2>
+    <p>Always check both the sum (+) and product (×) when solving diamond decimals. Start with known numbers, calculate missing values, and verify your answer. Practice improves speed and accuracy for algebra later. 🧠🔑</p>
+</div>
+
+<!-- Thank You -->
+<div class="slide">
+    <h2>🎉 Thank You! 🎉</h2>
+    <p>Keep practicing diamond decimals to improve your understanding of number relationships, decimals, and algebra. Each puzzle solved strengthens your logical thinking and math skills! 📚💎</p>
+</div>
+
+</div>
+
+<!-- Navigation -->
+<button id="prevBtn" class="nav-button" onclick="changeSlide(-1)">⬅ Back</button>
+<button id="nextBtn" class="nav-button" onclick="changeSlide(1)">Next ➡</button>
+
+<script>
+let currentSlide = 0;
+const slides = document.querySelectorAll('.slide');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+
+function showSlide(n){
+    slides.forEach((s,i)=>{
+        s.classList.remove('active');
+        if(i===n) s.classList.add('active');
+    });
+
+    // Disable buttons on first/last slide
+    if(n === 0){
+        prevBtn.disabled = true;
+        prevBtn.classList.remove('enabled');
+    } else {
+        prevBtn.disabled = false;
+        prevBtn.classList.add('enabled');
+    }
+
+    if(n === slides.length - 1){
+        nextBtn.disabled = true;
+        nextBtn.classList.remove('enabled');
+    } else {
+        nextBtn.disabled = false;
+        nextBtn.classList.add('enabled');
+    }
+}
+
+function changeSlide(step){
+    currentSlide += step;
+    if(currentSlide<0) currentSlide=0;
+    if(currentSlide>=slides.length) currentSlide=slides.length-1;
+    showSlide(currentSlide);
+}
+
+showSlide(currentSlide);
+</script>
+
+</body>
+</html>
